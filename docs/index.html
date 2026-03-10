@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>开始我的90天AI转型之旅 - 程晨的AI学习博客</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        h1 {
+            color: #2d3748;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .subtitle {
+            color: #718096;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        
+        .author-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+            color: #4a5568;
+        }
+        
+        .tag {
+            display: inline-block;
+            background: #edf2f7;
+            color: #4a5568;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin: 2px;
+        }
+        
+        h2 {
+            color: #4a5568;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        h3 {
+            color: #2d3748;
+            margin: 25px 0 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #4a5568;
+        }
+        
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .code-block {
+            background: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            color: #2d3748;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #a78bfa40 0%, #f0abfc40 100%);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        
+        .section {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+        }
+        
+        .success {
+            border-left-color: #48bb78;
+        }
+        
+        .warning {
+            border-left-color: #ed8936;
+        }
+        
+        .info {
+            border-left-color: #4299e1;
+        }
+        
+        .emoji {
+            font-size: 1.2em;
+            margin-right: 5px;
+        }
+        
+        .progress-bar {
+            height: 10px;
+            background: #e2e8f0;
+            border-radius: 5px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            width: 1%;
+            border-radius: 5px;
+            transition: width 0.5s ease;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            color: #718096;
+            font-size: 0.9em;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px 5px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 开始我的90天AI转型之旅</h1>
+            <div class="subtitle">从零开始，90天掌握AI核心技能</div>
+            
+            <div class="author-info">
+                <span>👤 作者：程晨</span>
+                <span>📅 日期：2026年3月10日</span>
+            </div>
+            
+            <div class="tags">
+                <span class="tag">#AI转型</span>
+                <span class="tag">#Python</span>
+                <span class="tag">#数据科学</span>
+                <span class="tag">#机器学习</span>
+                <span class="tag">#学习记录</span>
+            </div>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        
+        <div class="section info">
+            <h2><span class="emoji">📅</span> 为什么开始这个旅程</h2>
+            <p>你好，我是程晨，一名正在寻找AI相关工作的求职者。</p>
+            <p>在过去的一段时间里，我投递了许多简历，但反响并不理想。我意识到，在AI快速发展的时代，仅仅有传统的工作经验已经不够了。我需要<strong>系统地建立自己的AI技能体系</strong>，并且<strong>通过实际项目证明自己的能力</strong>。</p>
+            <p>于是，我决定开启这个<strong>90天AI转型冲刺计划</strong>。</p>
+        </div>
+        
+        <div class="section success">
+            <h2><span class="emoji">🎯</span> 90天目标</h2>
+            <p>我的目标很简单：</p>
+            <ul>
+                <li><strong>掌握Python数据科学核心技能</strong></li>
+                <li><strong>完成多个实战项目建立作品集</strong></li>
+                <li><strong>建立技术影响力，获得行业认可</strong></li>
+                <li><strong>90天后胜任AI产品经理/解决方案专家岗位</strong></li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2><span class="emoji">📋</span> 第1天：环境搭建</h2>
+            <p>今天是第1天，我完成了以下准备工作：</p>
+            
+            <h3>1. Python环境配置</h3>
+            <ul>
+                <li>创建了专门的虚拟环境：<code>~/ai-transformation/venv/</code></li>
+                <li>验证了Python 3.12.3环境</li>
+            </ul>
+            
+            <h3>2. 核心库准备安装</h3>
+            <ul>
+                <li>pandas - 数据处理</li>
+                <li>numpy - 数值计算</li>
+                <li>matplotlib - 数据可视化</li>
+                <li>scikit-learn - 机器学习</li>
+                <li>jupyter - 交互式编程</li>
+            </ul>
+            
+            <h3>3. GitHub配置</h3>
+            <ul>
+                <li>创建了GitHub账号</li>
+                <li>建立了仓库：<code>ai-transformation-90days</code></li>
+                <li>学习了基本的Git操作</li>
+            </ul>
+            
+            <h3>4. 技术博客创建（正在进行）</h3>
+            <ul>
+                <li>选择GitHub Pages作为博客平台</li>
+                <li>创建了第一篇博客内容</li>
+                <li>开始建立学习记录系统</li>
+            </ul>
+        </div>
+        
+        <div class="section warning">
+            <h2><span class="emoji">🚧</span> 遇到的挑战</h2>
+            
+            <h3>挑战1：选择合适的博客平台</h3>
+            <p><strong>问题</strong>：有太多选择，不知道哪个最适合初学者</p>
+            <p><strong>解决方案</strong>：从最简单的GitHub Pages开始，先发布内容，再优化平台</p>
+            
+            <h3>挑战2：保持学习动力</h3>
+            <p><strong>问题</strong>：90天是很长的时间，担心半途而废</p>
+            <p><strong>解决方案</strong>：建立每日提醒和汇报机制，把大目标分解为小任务</p>
+            
+            <h3>挑战3：技术问题解决</h3>
+            <p><strong>问题</strong>：遇到技术问题不知道如何高效解决</p>
+            <p><strong>解决方案</strong>：建立标准的问题解决流程：搜索 -> 文档 -> 求助</p>
+        </div>
+        
+        <div class="section info">
+            <h2><span class="emoji">🍋</span> Miss Lemon的支持</h2>
+            <p>在这个过程中，我使用CoPaw的AI助手Miss Lemon来提供技术支持。她的帮助包括：</p>
+            <ul>
+                <li><strong>环境配置指导</strong> - Python、Git、博客平台</li>
+                <li><strong>学习资源推荐</strong> - 教程、文档、实战项目</li>
+                <li><strong>进度跟踪督促</strong> - 每日提醒和检查</li>
+                <li><strong>问题解决协助</strong> - 技术问题分析和解决方案</li>
+            </ul>
+        </div>
+        
+        <div class="section success">
+            <h2><span class="emoji">💪</span> 给同样在转型路上的你</h2>
+            <p>如果你也在考虑AI转型，我的建议是：</p>
+            <ul>
+                <li><strong>不要等待完美时机</strong> - 现在就是最好的开始时间</li>
+                <li><strong>先完成再完美</strong> - 第一个版本不用完美，先做出来</li>
+                <li><strong>建立支持系统</strong> - 找到合适的学习伙伴或工具</li>
+                <li><strong>享受学习过程</strong> - 把学习当成探索和成长</li>
+            </ul>
+        </div>
+        
+        <div class="social-links">
+            <a href="#" class="btn">📁 GitHub</a>
+            <a href="#" class="btn">📝 知乎专栏</a>
+            <a href="#" class="btn">💬 联系我</a>
+        </div>
+        
+        <div class="footer">
+            <p>感谢阅读！如果对你有帮助，欢迎点赞、收藏、分享！</p>
+            <p>有任何问题或建议，欢迎在评论区留言！</p>
+            <p style="margin-top: 20px;">下一篇预告：Pandas数据操作实战 - 如何用Python分析我的简历数据</p>
+            <p style="margin-top: 10px; font-size: 0.8em;">© 2026 程晨的AI学习博客 | 90天AI转型冲刺计划</p>
+        </div>
+    </div>
+    
+    <script>
+        // 简单的进度条动画
+        document.addEventListener('DOMContentLoaded', function() {
+            const progressBar = document.getElementById('progress');
+            progressBar.style.width = '1%';
+            
+            setTimeout(() => {
+                progressBar.style.width = '100%';
+            }, 100);
+            
+            // 模拟阅读进度
+            window.addEventListener('scroll', function() {
+                const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+                progressBar.style.width = Math.min(scrolled, 100) + '%';
+            });
+        });
+    </script>
+</body>
+</html>
